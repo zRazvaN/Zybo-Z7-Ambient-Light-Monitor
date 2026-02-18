@@ -1,0 +1,3 @@
+D:/FACULTATE/ANUL3/SEMESTRU1/SSC/PROIECT/PlatformaV2/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+D:/FACULTATE/ANUL3/SEMESTRU1/SSC/PROIECT/PlatformaV2/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+D:/FACULTATE/ANUL3/SEMESTRU1/SSC/PROIECT/PlatformaV2/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir
